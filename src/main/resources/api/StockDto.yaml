@@ -1,0 +1,16 @@
+type: object
+required:
+  - productName
+  - isAvailable
+  - quantity
+properties:
+  productName:
+    type: string
+  isAvailable:
+    type: boolean
+  quantity:
+    type: integer
+    format: int32
+  productId:
+    type: integer
+    format: int32

@@ -1,0 +1,25 @@
+openapi: 3.0.3
+info:
+  title: Warehouse Service API
+  version: 1.0.0
+
+# Пути (paths) можно оставить — так как мы отключили generateApis,
+# плагин просто проигнорирует эту секцию и не будет создавать контроллер.
+paths:
+  /api/v1/stock/{productId}:
+    get:
+      summary: Проверить наличие товара
+      operationId: getStockById
+      parameters:
+        - name: productId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Успех
+          content:
+            application/json:
+              schema:
+                $ref: 'StockDto.yaml'
