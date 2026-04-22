@@ -3,8 +3,6 @@ info:
   title: Warehouse Service API
   version: 1.0.0
 
-# Пути (paths) можно оставить — так как мы отключили generateApis,
-# плагин просто проигнорирует эту секцию и не будет создавать контроллер.
 paths:
   /api/v1/stock/{productId}:
     get:
